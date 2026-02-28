@@ -1,0 +1,102 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0e0f11;
+  --bg-2: #16181c;
+  --bg-3: #1e2128;
+  --surface: #23262e;
+  --surface-2: #2a2e38;
+  --border: #2e323e;
+  --border-light: #3a3f4e;
+  --text-primary: #f0f2f7;
+  --text-secondary: #8b90a0;
+  --text-muted: #555b6e;
+  --accent: #6c8aff;
+  --accent-hover: #7f9bff;
+
+  --col-1: #6c8aff;
+  --col-1-soft: rgba(108, 138, 255, 0.12);
+  --col-2: #f4a261;
+  --col-2-soft: rgba(244, 162, 97, 0.12);
+  --col-3: #2ec4b6;
+  --col-3-soft: rgba(46, 196, 182, 0.12);
+  --col-4: #e84393;
+  --col-4-soft: rgba(232, 67, 147, 0.12);
+  --col-5: #a78bfa;
+  --col-5-soft: rgba(167, 139, 250, 0.12);
+  --col-6: #34d399;
+  --col-6-soft: rgba(52, 211, 153, 0.12);
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --shadow: 0 4px 20px rgba(0,0,0,0.4);
+  --shadow-lg: 0 8px 40px rgba(0,0,0,0.6);
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input, textarea {
+  font-family: inherit;
+  outline: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
